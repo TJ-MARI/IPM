@@ -1,7 +1,7 @@
 This is official implementation of ICCV2025 paper *Toward Better Out-painting: Improving the Image Composition with Initialization Policy Model*.
 Our method is mainly designed for the Foreground-Conditioned Outpainting (FCO) task, aiming to enhance the image composition quality of synthesized images from the perspective of improving low-frequency signals of images.
 
-![method](.\asset\method.png)
+![method](./asset/method.png)
 This repository provides the following open-source content:
 
 - [x] Complete training and testing datasets
@@ -97,4 +97,5 @@ If you use this project for research, please cite the relevant paper.
   pages={16938--16947},
   year={2025}
 }
+
 ```
